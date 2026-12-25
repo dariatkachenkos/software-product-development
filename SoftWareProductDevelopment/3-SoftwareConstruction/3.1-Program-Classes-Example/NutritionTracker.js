@@ -13,7 +13,7 @@ class NutritionEntry {
 
     isValid() {
         const forbidden = /[<>{}\[\]]/;
-        return this.foodName && this.foodName.trim().length >= 2 && !forbidden.test(this.foodName);
+        return this.foodName && this.foodName.trim().length >= 3 && !forbidden.test(this.foodName);
     }
 }
 
