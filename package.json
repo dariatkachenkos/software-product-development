@@ -1,0 +1,12 @@
+{
+  "name": "creative-flow",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CreativeFlow: трекер якості творчого життя",
+  "scripts": {
+    "test": "jest"
+  },
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}
